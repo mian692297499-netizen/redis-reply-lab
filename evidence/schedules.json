@@ -1,0 +1,66 @@
+[
+  {
+    "op": "SET",
+    "landed": false,
+    "replay": false,
+    "beforePeer": "seed",
+    "observed": "B",
+    "final": "B"
+  },
+  {
+    "op": "SET",
+    "landed": false,
+    "replay": true,
+    "beforePeer": "seed",
+    "observed": "B",
+    "final": "A"
+  },
+  {
+    "op": "SET",
+    "landed": true,
+    "replay": false,
+    "beforePeer": "A",
+    "observed": "B",
+    "final": "B"
+  },
+  {
+    "op": "SET",
+    "landed": true,
+    "replay": true,
+    "beforePeer": "A",
+    "observed": "B",
+    "final": "A"
+  },
+  {
+    "op": "DEL",
+    "landed": false,
+    "replay": false,
+    "beforePeer": "seed",
+    "observed": "B",
+    "final": "B"
+  },
+  {
+    "op": "DEL",
+    "landed": false,
+    "replay": true,
+    "beforePeer": "seed",
+    "observed": "B",
+    "final": "absent"
+  },
+  {
+    "op": "DEL",
+    "landed": true,
+    "replay": false,
+    "beforePeer": "absent",
+    "observed": "B",
+    "final": "B"
+  },
+  {
+    "op": "DEL",
+    "landed": true,
+    "replay": true,
+    "beforePeer": "absent",
+    "observed": "B",
+    "final": "absent"
+  }
+]
